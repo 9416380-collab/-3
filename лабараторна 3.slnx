@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Lab3_3.BLL/Lab3_3.BLL.csproj" />
+  <Project Path="Lab3_3.DAL/Lab3_3.DAL.csproj" />
+  <Project Path="Lab3_3.Part1/Lab3_3.Part1.csproj" />
+  <Project Path="Lab3_3.PL/Lab3_3.PL.csproj" />
+  <Project Path="лабараторна 3/лабараторна 3.csproj" />
+</Solution>
